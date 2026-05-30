@@ -1,0 +1,17 @@
+{
+  "name": "smart-canteen-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full stack Smart Canteen Pro monorepo",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix client && npm install --prefix server",
+    "setup": "cp .env.example .env 2>nul || echo 'Root .env already exists' && echo 'Environment setup complete!'",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "npx concurrently \"npm run client\" \"npm run server\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

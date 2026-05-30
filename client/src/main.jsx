@@ -1,0 +1,13 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter } from 'react-router-dom'
+import './index.css'
+import SmartCanteenProApp from './SmartCanteenProApp.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BrowserRouter>
+      <SmartCanteenProApp />
+    </BrowserRouter>
+  </StrictMode>,
+)

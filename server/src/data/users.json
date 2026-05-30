@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "local-1774809190730",
+    "name": "ria",
+    "email": "ria@gmail.com",
+    "password": "$2b$10$k1dt7VEfzH4xir7vZxNR1eE5T1U0wDY4oh5ZCLCSsZNXYAM1.Yvse"
+  },
+  {
+    "_id": "local-1774809286695",
+    "name": "user1",
+    "email": "abc_new@gmail.com",
+    "password": "$2b$10$VpfXpOTe7n2hU6HpNtM4ROJxEfIr.Qk.4PZrBa/pVtB55kdR3OHMa"
+  },
+  {
+    "_id": "local-1774855037844",
+    "name": "mayank",
+    "email": "may@gmail.com",
+    "password": "$2b$10$Ao3WNFsH62G9ZkE7OmbbxOnsEHpHqo7NurzmAXG5bF/Rxp9LVoEuy"
+  },
+  {
+    "_id": "local-1779957006239",
+    "name": "rohit",
+    "email": "rohitsingh45672@gmail.com",
+    "password": "$2b$10$BtfM9JtqhZnj4W8EKkULNOpTEKs9eP6JcXNqkeWC.1newsE/nIABy",
+    "isVerified": false,
+    "verificationToken": "1c1566f23fa390d1f6629a3922464b9b"
+  }
+]

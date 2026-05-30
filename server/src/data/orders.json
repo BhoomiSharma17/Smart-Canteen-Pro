@@ -1,0 +1,171 @@
+[
+  {
+    "_id": "local-1774981427662",
+    "userId": "local-1774809190730",
+    "items": [
+      {
+        "restaurantId": "saravana-bhavan",
+        "restaurantName": "Saravana Bhavan",
+        "name": "Idli Sambar",
+        "price": 150,
+        "image": "/images/menu/idli-sambar.jpg",
+        "quantity": 1
+      },
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Dahi Bhalla",
+        "price": 170,
+        "image": "/images/menu/dahi-bhalla.jpg",
+        "quantity": 3
+      },
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Papdi Chaat",
+        "price": 165,
+        "image": "/images/menu/papdi-chaat.jpg",
+        "quantity": 1
+      },
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Kesar Rasmalai",
+        "price": 190,
+        "image": "/images/menu/rasmalai.jpg",
+        "quantity": 2
+      }
+    ],
+    "totalAmount": 1205,
+    "couponDiscount": 0,
+    "finalAmount": 1205,
+    "deliveryAddress": {
+      "name": "ria",
+      "phone": "1234567890",
+      "address": "Clement Town dehradun",
+      "landmark": "",
+      "city": "Dehradun",
+      "pincode": "248001"
+    },
+    "paymentStatus": "paid",
+    "razorpayOrderId": "order_mock_1774981422063",
+    "razorpayPaymentId": "pay_mock_1774981424385",
+    "razorpaySignature": "mock_signature",
+    "createdAt": "2026-03-31T18:23:47.666Z"
+  },
+  {
+    "_id": "local-1775016781048",
+    "userId": "local-1774809190730",
+    "items": [
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Kesar Rasmalai",
+        "price": 190,
+        "image": "/images/menu/rasmalai.jpg",
+        "quantity": 1
+      },
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Papdi Chaat",
+        "price": 165,
+        "image": "/images/menu/papdi-chaat.jpg",
+        "quantity": 2
+      }
+    ],
+    "totalAmount": 520,
+    "couponDiscount": 0,
+    "finalAmount": 520,
+    "deliveryAddress": {
+      "name": "ria",
+      "phone": "1234567890",
+      "address": "Clement Town dehradun",
+      "landmark": "",
+      "city": "Dehradun",
+      "pincode": "248001"
+    },
+    "paymentStatus": "paid",
+    "razorpayOrderId": "order_mock_1775016778966",
+    "razorpayPaymentId": "pay_mock_1775016780972",
+    "razorpaySignature": "mock_signature",
+    "createdAt": "2026-04-01T04:13:01.048Z"
+  },
+  {
+    "_id": "local-1775025359910",
+    "userId": "local-1774809190730",
+    "items": [
+      {
+        "restaurantId": "bikanervala",
+        "restaurantName": "Bikanervala",
+        "name": "Papdi Chaat",
+        "price": 165,
+        "image": "/images/menu/papdi-chaat.jpg",
+        "quantity": 3
+      }
+    ],
+    "totalAmount": 495,
+    "couponDiscount": 0,
+    "finalAmount": 495,
+    "deliveryAddress": {
+      "name": "ria",
+      "phone": "1234567890",
+      "address": "Clement Town dehradun",
+      "landmark": "",
+      "city": "Dehradun",
+      "pincode": "248001"
+    },
+    "paymentStatus": "paid",
+    "razorpayOrderId": "order_mock_1775025357811",
+    "razorpayPaymentId": "pay_mock_1775025359823",
+    "razorpaySignature": "mock_signature",
+    "createdAt": "2026-04-01T06:35:59.910Z"
+  },
+  {
+    "_id": "local-1779854849187",
+    "userId": "local-1774809190730",
+    "items": [
+      {
+        "restaurantId": "dominos-india",
+        "restaurantName": "Domino's India",
+        "name": "Farmhouse Pizza",
+        "price": 329,
+        "image": "/images/menu/farmhouse-pizza.jpg",
+        "quantity": 3
+      },
+      {
+        "restaurantId": "karims",
+        "restaurantName": "Karim's",
+        "name": "Chicken Jahangiri",
+        "price": 380,
+        "image": "/images/menu/chicken-jahangiri.jpg",
+        "quantity": 1
+      },
+      {
+        "restaurantId": "baskin-robbins",
+        "restaurantName": "Baskin Robbins",
+        "name": "Mississippi Mud Scoop",
+        "price": 120,
+        "image": "/images/menu/mississippi-mud.jpg",
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 1487,
+    "couponCode": "FLAT50",
+    "couponDiscount": 50,
+    "finalAmount": 1437,
+    "deliveryAddress": {
+      "name": "ria",
+      "phone": "1234567890",
+      "address": "dehradun ",
+      "landmark": "",
+      "city": "dehradun",
+      "pincode": "248001"
+    },
+    "paymentStatus": "paid",
+    "razorpayOrderId": "order_mock_1779854847110",
+    "razorpayPaymentId": "pay_mock_1779854849144",
+    "razorpaySignature": "mock_signature",
+    "createdAt": "2026-05-27T04:07:29.187Z"
+  }
+]
